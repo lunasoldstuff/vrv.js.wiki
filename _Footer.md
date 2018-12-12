@@ -1,0 +1,1 @@
+The Documentation in this wiki is licensed under the MIT License. [Read More At Wikipedia](https://en.wikipedia.org/wiki/MIT_License).
